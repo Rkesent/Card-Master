@@ -1,0 +1,5 @@
+{
+  "name": "NiuNiu Calculator",
+  "description": "A specialized calculator for the 5-card poker game. It quickly identifies the 3-card base sum (10/20) and calculates the points of the remaining cards.",
+  "requestFramePermissions": []
+}
